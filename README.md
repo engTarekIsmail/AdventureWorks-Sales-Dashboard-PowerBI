@@ -15,7 +15,8 @@ An interactive **Sales Analytics Dashboard** built with **Power BI Desktop**, po
 
 ## 🖼️ Dashboard Preview
 
-![AdventureWorks Sales Dashboard](images/Dashboard.png)
+![AdventureWorks Sales Dashboard]<img width="1165" height="649" alt="image" src="https://github.com/user-attachments/assets/7a403f50-a75b-4616-9b2b-181a911cdc5a" />
+
 
 ---
 
